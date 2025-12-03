@@ -1,0 +1,133 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color:black;
+    color: white;
+}
+.border{
+    border: 2px solid red;
+    margin: 3px;
+}
+.flex{
+    display:flex;
+}
+.justify-center{
+    justify-content: center;
+}
+.items-center{
+    align-items: center;
+}
+.left{
+    width: 25vw;
+    
+}
+.right{
+    width:75vw
+}
+.home ul li{
+    display: flex;
+    gap: 15px;
+    width: 14x;
+    list-style: none;
+    padding: 10px;
+}
+.logo{
+    padding: 6px;
+}
+.playlist{
+    display: flex;
+    gap: 15px;
+    width: 14x;
+    list-style: none;
+    padding-top: 10px;
+    align-items: center;
+}
+h2{
+    font-size: 15px;
+}
+.playlist img{
+    width: 25px;
+    height: 25px;
+    padding-left: 7px;
+}
+.footer{
+    display: flex;
+    gap : 5px;
+    position: absolute;
+    bottom:0px
+    
+
+}
+.footer a{
+    text-decoration: none;
+    color: grey
+    
+    
+}
+.library{
+    min-height: 80vh;
+    position: relative;
+}
+f2{
+    font-size: 12px;
+}
+span{
+    color: grey;
+    font-size: 12px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(50, 50, 49);
+     padding: 15px;
+    margin: 10px;
+    
+}
+.spotifyplaylist{
+    
+    margin: 10px;
+    padding: 10px;
+}
+.cardcomponenet{
+    margin: 30px;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+
+
+}
+
+
+.card {
+    padding: 10px;
+    width: 100px;
+    position: relative;
+    background-color: rgb(39, 37, 37);
+
+
+}
+.card img{
+    
+    background-size: cover;
+}
+.card *{
+    padding-top: 10px;
+    
+}
+
+.play{
+    position: absolute;
+    bottom: 95px;
+    right: 12px;
+    opacity: 0;
+    transition: all 0.3s ease-out;
+    
+}
+.card:hover .play{
+    opacity: 1;
+    cursor: pointer;
+}

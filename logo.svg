@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="25" viewBox="0 0 320 120">
+  <!-- White Spotify glyph -->
+  <circle cx="60" cy="60" r="50" fill="#FFFFFF"/>
+  <path d="M40 45c14-7 36-7 50 0" stroke="#000000" stroke-width="7" stroke-linecap="round"/>
+  <path d="M37 62c16-8 42-8 58 0" stroke="#000000" stroke-width="7" stroke-linecap="round"/>
+  <path d="M35 78c18-8 48-8 66 0" stroke="#000000" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- White text -->
+  <text x="130" y="75" font-size="48" font-weight="700"
+        font-family="Arial, Helvetica, sans-serif" fill="#FFFFFF">
+    Spotify
+  </text>
+</svg>
