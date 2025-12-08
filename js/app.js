@@ -171,7 +171,24 @@ else {
 }
 
 })
+previous.addEventListener("click",()=>{
+    
+    currSong.pause()
+    let index=songs.indexOf(currSong.src.split("/").slice(-1)[0])
+    if((index-1)>=0){
+        playMusic(songs[index-1])
 
+    }
+})
+next.addEventListener("click",()=>{
+    console.log("clicked")
+     currSong.pause()
+    let index=songs.indexOf(currSong.src.split("/").slice(-1)[0])
+    if((index+1)<(songs.length)){
+        playMusic(songs[index+1])
+
+    }
+})
 
 
 }
