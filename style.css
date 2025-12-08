@@ -172,7 +172,7 @@ span{
     
     display: flex;
     
-    justify-content: space-between;
+    justify-content: space-around;
     padding: 5px;
      position: relative;
     bottom: 0px;
@@ -217,7 +217,7 @@ span{
 .songtime {
     width: 125px;
     color: black;
-    padding: 0 12px;
+    padding: 12px
 }
 
 .songlist ul {
@@ -253,4 +253,10 @@ span{
 }
 .seekbar{
     cursor: pointer;
+}
+.volume{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 15px;
 }
