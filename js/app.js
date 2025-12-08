@@ -38,7 +38,7 @@ for (let i=0;i<as.length;i++) {
 let songUL = document.querySelector(".songlist").getElementsByTagName("ul")[0]
     songUL.innerHTML = ""
     for (const song of songs) {
-        songUL.innerHTML = songUL.innerHTML + `<li><img class="invert" width="34" src="/music.svg" alt="">
+        songUL.innerHTML = songUL.innerHTML + `<li><img class="invert" width="34" src="img/music.svg" alt="">
                             <div class="info">
                                 <div> ${song.replaceAll("%20", " " )
                                           }</div>
@@ -46,7 +46,7 @@ let songUL = document.querySelector(".songlist").getElementsByTagName("ul")[0]
                             </div>
                             <div class="playnow">
                                 <span>Play Now</span>
-                                <img class="invert" src="/play.svg" alt="">
+                                <img class="invert" src="img/play.svg" alt="">
                             </div> </li>`;
     }
 
@@ -64,7 +64,7 @@ const playMusic = (track, pause = false) => {
     currSong.src = `/${currFolder}/` + track
     if (!pause) {
         currSong.play();  
-        play.src = "pause.svg" 
+        play.src = "img/pause.svg" 
     }
     document.querySelector(".songinfo").innerHTML = decodeURI(track)
     document.querySelector(".songtime").innerHTML = "00:00 / 00:00"
@@ -94,7 +94,7 @@ async function displayAlbums() {
             let response = await a.json(); 
             cardcomponent.innerHTML= cardcomponent.innerHTML + `<div class="card" data-folder = "${folder}">
                     <div class="play">
-                        <img src="play.svg" alt="play" class=""/>
+                        <img src="img/play.svg" alt="play" class=""/>
                     </div>
                     <img src="https://images.unsplash.com/photo-1764377723223-2353064702b1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width="100px" height="100px" alt="playlist"/>
                     <h2>
@@ -125,11 +125,11 @@ Array.from(document.getElementsByClassName("card")).forEach(e => {
     play.addEventListener("click",()=>{
     if(currSong.paused){
         currSong.play();
-        play.src="pause.svg"
+        play.src="img/pause.svg"
     }
     else{
         currSong.pause();
-        play.src="play.svg"
+        play.src="img/play.svg"
     }
      })
     currSong.addEventListener("timeupdate", () => {
@@ -149,28 +149,29 @@ Array.from(document.getElementsByClassName("card")).forEach(e => {
     document.querySelector(".volume").getElementsByTagName("input")[0].addEventListener("click",(e)=>{
         currSong.volume= parseInt(e.target.value)/100
         if(currSong.volume <= 0){
-          document.querySelector(".volume").getElementsByTagName("img")[0].src = "mute.svg";
+          document.querySelector(".volume").getElementsByTagName("img")[0].src = "img/mute.svg";
 
         }
         else{
-             document.querySelector(".volume").getElementsByTagName("img")[0].src = "volume.svg";
+             document.querySelector(".volume").getElementsByTagName("img")[0].src = "img/volume.svg";
 
         }
     })
 
 document.querySelector(".volume").getElementsByTagName("img")[0].addEventListener("click",(e) =>{
-    if (volume.src.includes("volume.svg")) {
-    volume.src = "mute.svg";
+    if (volume.src.includes("img/volume.svg")) {
+    volume.src = "img/mute.svg";
     currSong.volume = 0;
     document.querySelector(".volume input").value = 0;
 }
 else {
-    volume.src = "volume.svg";
+    volume.src = "img/volume.svg";
     currSong.volume = 0.1;
     document.querySelector(".volume input").value = 10;
 }
 
 })
+
 
 
 }
